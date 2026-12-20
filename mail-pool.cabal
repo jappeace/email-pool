@@ -57,7 +57,7 @@ common common-options
     -threaded
 
   build-depends:
-      base >=4.9.1.0 && <4.21.0
+      base >=4.9.1.0 && <4.23.0
 
   default-language: Haskell2010
 
